@@ -1,0 +1,12 @@
+{
+  "title": "REMAINS",
+  "tagline": "Every kill becomes a wall.",
+  "description": "A turn-based survival game on a fifteen by fifteen arena. Every enemy you cut down leaves a husk where it fell: permanent rubble that blocks movement, blocks sight, and can be shattered into shrapnel. You start with three actions a turn and three lives, and the crowd only grows. The only cover you get is the cover you make out of the things that tried to kill you.",
+  "genre": "strategy",
+  "kind": "game",
+  "controls": [
+    "mouse",
+    "keyboard"
+  ],
+  "players": "single"
+}
