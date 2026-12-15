@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "origin": "https://opengame.io",
+  "deploy": {
+    "key": "aa3cdeef-c549-4140-9ecb-81ca43a271d7",
+    "transport": "files",
+    "request": {
+      "gameId": "99dedfe2-e95b-4da0-8ffa-fcf720cf06b8",
+      "byteSize": 62535,
+      "fileCount": 6,
+      "sha256": "b230e2ae27009a86c9c48c3dbdf7371992a498ad1b0268d0328e3a4d12275687",
+      "manifest": {
+        "title": "REMAINS",
+        "description": "A turn-based survival game on a fifteen by fifteen arena. Every enemy you cut down leaves a husk where it fell: permanent rubble that blocks movement, blocks sight, and can be shattered into shrapnel. You start with three actions a turn and three lives, and the crowd only grows. The only cover you get is the cover you make out of the things that tried to kill you.",
+        "tagline": "Every kill becomes a wall.",
+        "genre": "strategy",
+        "kind": "game",
+        "controls": [
+          "mouse",
+          "keyboard"
+        ],
+        "multiplayer": {
+          "mode": "none",
+          "maxPlayers": 1
+        }
+      },
+      "metadataRevision": 1,
+      "metadata": "preserve"
+    },
+    "operationId": "b1f8d05b-8fec-407e-8f98-d61aa6a81b7a",
+    "terminal": true,
+    "uploaded": true
+  },
+  "gameId": "99dedfe2-e95b-4da0-8ffa-fcf720cf06b8",
+  "metadataRevision": 1
+}
