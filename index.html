@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>REMAINS</title>
+<meta name="description" content="A turn-based survival game where every enemy you kill becomes a wall." />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<div id="stage">
+  <canvas id="c"></canvas>
+
+  <div id="hud">
+    <div class="topbar">
+      <div class="stat">
+        <span class="k">WAVE</span>
+        <span class="v" id="wave">01</span>
+      </div>
+      <div class="stat mid">
+        <span class="k">HUSKS</span>
+        <span class="v small" id="husks">0</span>
+      </div>
+      <div class="stat right">
+        <span class="k">SCORE</span>
+        <span class="v" id="score">0</span>
+      </div>
+    </div>
+
+    <div class="bottombar">
+      <div class="vitals">
+        <span class="k">LIFE</span>
+        <div class="hearts" id="hearts"></div>
+        <span class="k apk">AP</span>
+        <div class="pips" id="pips"></div>
+      </div>
+      <div class="rightcol">
+        <button id="endTurn" class="endturn">END TURN <span class="kbd">SPACE</span></button>
+        <div class="hint" id="hint">
+          <span><b>CLICK</b> A FOE TO STRIKE</span>
+          <span><b>CLICK</b> A HUSK TO SHATTER IT</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="banner" class="banner"><div class="bt" id="bannerText"></div><div class="bs" id="bannerSub"></div></div>
+
+  <div id="title" class="overlay">
+    <div class="panel">
+      <h1>REMAINS</h1>
+      <p class="tag">Every kill becomes a wall.</p>
+      <div class="brief">
+        <p>You are the last thing standing in the arena. Cut a foe down and its husk stays where it fell — rubble that blocks movement, blocks sight, and can be shattered for shrapnel.</p>
+        <p>You are not fighting a crowd. You are building a maze out of the dead, and then surviving inside it.</p>
+      </div>
+      <div class="keys">
+        <div><b>CLICK / WASD</b><span>move · strike · shatter</span></div>
+        <div><b>SPACE</b><span>end your turn</span></div>
+        <div><b>R</b><span>restart</span></div>
+      </div>
+      <button id="startBtn" class="begin">ENTER THE ARENA</button>
+    </div>
+  </div>
+
+  <div id="over" class="overlay hidden">
+    <div class="panel">
+      <h2 id="overTitle">THE ARENA KEEPS YOU</h2>
+      <p class="tag" id="overSub">Your bones join the floor.</p>
+      <div class="stats">
+        <div><span class="k">WAVES</span><span class="v" id="ovWaves">0</span></div>
+        <div><span class="k">KILLS</span><span class="v" id="ovKills">0</span></div>
+        <div><span class="k">BEST CHAIN</span><span class="v" id="ovChain">0</span></div>
+        <div><span class="k">SCORE</span><span class="v" id="ovScore">0</span></div>
+      </div>
+      <button id="retryBtn" class="begin">GO AGAIN — R</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <div id="muteNote" class="mutenote">SOUND OFF</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
